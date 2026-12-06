@@ -78,3 +78,6 @@ logs/run_log.jsonl  step log of every run
 - `GROQ_API_KEY not found`: check the `.env` file in the same folder as `agent.py`.
 - `Groq rejected the API key`: create a new key in the Groq console.
 - Rate limit (429): the client waits and retries, then falls back to another model.
+
+##Streamlit Deployment
+URL: https://shoporderapperagent-cef39mc67stf9e9ybagdh4.streamlit.app/
